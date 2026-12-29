@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="BAAY-FAAL">
+  <defs>
+    <clipPath id="patch-clip">
+      <rect x="736" y="32" width="432" height="216" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="280" fill="#111111"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" fill="none" stroke="#2a2a2a"/>
+
+  <!-- Left Editorial Typography -->
+  <text x="48" y="68" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.4">STUDIO / OPEN SOURCE</text>
+
+  <text x="46" y="156" fill="#f5f0e8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2">BAAY-FAAL</text>
+
+  <text x="48" y="196" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.4">CREATIVE DEVELOPER &amp; BUILDER  •  CRAFTING MINIMAL OPEN-SOURCE TOOLS</text>
+
+  <rect x="48" y="218" width="180" height="30" rx="2" fill="#161616" stroke="#2a2a2a"/>
+  <text x="138" y="237" text-anchor="middle" fill="#f5f0e8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">GITHUB / @BAAY-FAAL</text>
+
+  <!-- Right Modern Geometric Patchwork -->
+  <g clip-path="url(#patch-clip)">
+    <rect x="736" y="32" width="72" height="72" fill="#111111"/>
+    <path d="M736,104 A72,72 0 0 1 808,32 L808,104 Z" fill="#c96a4b"/>
+    <rect x="808" y="32" width="72" height="72" fill="#d4a03e"/>
+    <circle cx="844" cy="68" r="24" fill="#1e1e1e"/>
+    <rect x="880" y="32" width="72" height="72" fill="#2d6a4f"/>
+    <polygon points="880,32 952,32 880,104" fill="#f5f0e8"/>
+    <rect x="952" y="32" width="72" height="72" fill="#1e1e1e"/>
+    <path d="M952,32 A72,72 0 0 1 1024,104 L952,104 Z" fill="#d4a03e"/>
+    <rect x="1024" y="32" width="72" height="72" fill="#f5f0e8"/>
+    <rect x="1024" y="68" width="72" height="36" fill="#c96a4b"/>
+    <rect x="1096" y="32" width="72" height="72" fill="#2d6a4f"/>
+    <circle cx="1168" cy="32" r="72" fill="#1e1e1e"/>
+    <rect x="736" y="104" width="72" height="72" fill="#2d6a4f"/>
+    <circle cx="772" cy="140" r="28" fill="#2d6a4f"/>
+    <polygon points="736,104 808,176 736,176" fill="#d4a03e"/>
+    <rect x="808" y="104" width="72" height="72" fill="#f5f0e8"/>
+    <path d="M880,104 A72,72 0 0 0 808,176 L880,176 Z" fill="#1e1e1e"/>
+    <rect x="880" y="104" width="72" height="72" fill="#c96a4b"/>
+    <circle cx="916" cy="140" r="18" fill="#f5f0e8"/>
+    <rect x="952" y="104" width="72" height="72" fill="#111111"/>
+    <rect x="952" y="104" width="36" height="72" fill="#2d6a4f"/>
+    <circle cx="1006" cy="140" r="14" fill="#c96a4b"/>
+    <rect x="1024" y="104" width="72" height="72" fill="#d4a03e"/>
+    <polygon points="1096,104 1096,176 1024,176" fill="#1e1e1e"/>
+    <rect x="1096" y="104" width="72" height="72" fill="#c96a4b"/>
+    <path d="M1096,104 A72,72 0 0 0 1168,176 L1168,104 Z" fill="#f5f0e8"/>
+    <rect x="736" y="176" width="72" height="72" fill="#1e1e1e"/>
+    <rect x="754" y="194" width="36" height="36" fill="#f5f0e8"/>
+    <rect x="808" y="176" width="72" height="72" fill="#d4a03e"/>
+    <polygon points="808,176 880,176 880,248" fill="#2d6a4f"/>
+    <rect x="880" y="176" width="72" height="72" fill="#f5f0e8"/>
+    <path d="M880,248 A72,72 0 0 1 952,176 L952,248 Z" fill="#1e1e1e"/>
+    <rect x="952" y="176" width="72" height="72" fill="#c96a4b"/>
+    <polygon points="952,176 1024,248 952,248" fill="#d4a03e"/>
+    <rect x="1024" y="176" width="72" height="72" fill="#2d6a4f"/>
+    <circle cx="1060" cy="212" r="24" fill="#f5f0e8"/>
+    <rect x="1096" y="176" width="72" height="72" fill="#1e1e1e"/>
+    <path d="M1096,176 A72,72 0 0 1 1168,248 L1096,248 Z" fill="#c96a4b"/>
+  </g>
+  <rect x="736" y="32" width="432" height="216" rx="2" fill="none" stroke="#2a2a2a"/>
+</svg>
