@@ -4,22 +4,22 @@
   "display_name": "BAAY-FAAL",
   "subtitle": "FULLSTACK & MOBILE DEVELOPER  •  </BAAY_HACKER>",
   "badge": "GITHUB / @BAAY-FAAL",
-  "pinned_repos": ["eventpass", "kaaydeuk", "sett_wecc"],
+  "pinned_repos": ["kocc", "eventpass", "baayfaalAI"],
   "project_overrides": {
+    "kocc": {
+      "name": "KOCC",
+      "description": "Projet phare en cours de développement par </Baay_Hacker>.",
+      "language": "PROJECT"
+    },
     "eventpass": {
       "name": "EVENTPASS",
-      "description": "Application de billetterie événementielle conçue avec Flutter et Express.js.",
-      "language": "FLUTTER"
+      "description": "Billetterie événementielle mobile avec Flutter et Express.js.",
+      "language": "FLUTTER / JS"
     },
-    "kaaydeuk": {
-      "name": "KAAYDEUK",
-      "description": "Plateforme de covoiturage interurbain propulsée par Flutter et Django.",
-      "language": "FLUTTER"
-    },
-    "sett_wecc": {
-      "name": "SETT WECC",
-      "description": "Service mobile de blanchisserie et pressing bâti avec Flutter et Flask.",
-      "language": "FLUTTER"
+    "baayfaalai": {
+      "name": "BAAYFAAL AI",
+      "description": "Projet d'intelligence artificielle et d'automatisation en Python.",
+      "language": "PYTHON / AI"
     }
   },
   "palette": {

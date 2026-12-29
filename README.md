@@ -59,7 +59,9 @@ Mon pseudonyme **`</Baay_Hacker>`** unit mes racines et ma passion : les valeurs
 
 | Projet | Catégorie | Stack Principale | Statut / Lien |
 | :--- | :--- | :--- | :--- |
+| **Kocc** | Projet Phare | — | Privé / En cours |
 | **EventPass** | Billetterie Événementielle | Flutter, Express.js | [Dépôt Public](https://github.com/Baay-Faal/eventpass) |
+| **baayfaalAI** | Intelligence Artificielle | Python | [Dépôt Public](https://github.com/Baay-Faal/baayfaalAI) |
 | **KaayDeuk** | Covoiturage Interurbain | Flutter, Django | [Dépôt Public](https://github.com/Baay-Faal/kaaydeuk) |
 | **Sett Wecc** | Blanchisserie & Pressing | Flutter, Flask | [Dépôt Public](https://github.com/Baay-Faal/sett_wecc) |
 | **NetMapper** | Topologies Réseau (Groupe) | PHP, JavaScript, HTML/CSS | [Dépôt Public](https://github.com/pln4real/netmapper) |

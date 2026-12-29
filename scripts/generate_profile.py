@@ -156,11 +156,24 @@ def fetch_github_data(username: str, config: dict) -> dict:
 
     # Select featured repos
     pinned = [name.lower() for name in config.get("pinned_repos", [])]
+    overrides = {
+        k.lower(): v for k, v in config.get("project_overrides", {}).items()
+    }
     repo_map = {r["name"].lower(): r for r in own_repos}
     featured: list[dict] = []
     for name in pinned:
         if name in repo_map:
             featured.append(repo_map[name])
+        elif name in overrides:
+            ov = overrides[name]
+            featured.append(
+                {
+                    "name": ov.get("name", name),
+                    "description": ov.get("description", "Featured project on GitHub."),
+                    "language": ov.get("language", "CODE"),
+                    "stargazers_count": 0,
+                }
+            )
 
     if len(featured) < 3:
         ranked = sorted(
@@ -179,9 +192,6 @@ def fetch_github_data(username: str, config: dict) -> dict:
             if len(featured) >= 3:
                 break
 
-    overrides = {
-        k.lower(): v for k, v in config.get("project_overrides", {}).items()
-    }
     projects = []
     for r in featured[:3]:
         key = r["name"].lower()
