@@ -179,15 +179,27 @@ def fetch_github_data(username: str, config: dict) -> dict:
             if len(featured) >= 3:
                 break
 
-    projects = [
-        {
-            "name": r["name"],
-            "description": (r.get("description") or "Open-source repository on GitHub.").strip(),
-            "language": (r.get("language") or "CODE").upper(),
-            "stars": int(r.get("stargazers_count", 0)),
-        }
-        for r in featured[:3]
-    ]
+    overrides = {
+        k.lower(): v for k, v in config.get("project_overrides", {}).items()
+    }
+    projects = []
+    for r in featured[:3]:
+        key = r["name"].lower()
+        ov = overrides.get(key, {})
+        projects.append(
+            {
+                "name": ov.get("name") or r["name"],
+                "description": (
+                    ov.get("description")
+                    or r.get("description")
+                    or "Open-source repository on GitHub."
+                ).strip(),
+                "language": (
+                    ov.get("language") or r.get("language") or "CODE"
+                ).upper(),
+                "stars": int(r.get("stargazers_count", 0)),
+            }
+        )
 
     # Contributions via GraphQL when token is present; otherwise show public stats cleanly
     contrib = fetch_graphql_contributions(username, token) if token else None

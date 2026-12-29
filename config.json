@@ -1,10 +1,27 @@
 {
   "username": "Baay-Faal",
-  "eyebrow": "STUDIO / OPEN SOURCE",
+  "eyebrow": "DAKAR, SENEGAL  •  JUST CODE IT.",
   "display_name": "BAAY-FAAL",
-  "subtitle": "CREATIVE DEVELOPER & BUILDER  •  CRAFTING MINIMAL OPEN-SOURCE TOOLS",
+  "subtitle": "FULLSTACK & MOBILE DEVELOPER  •  </BAAY_HACKER>",
   "badge": "GITHUB / @BAAY-FAAL",
-  "pinned_repos": [],
+  "pinned_repos": ["eventpass", "kaaydeuk", "sett_wecc"],
+  "project_overrides": {
+    "eventpass": {
+      "name": "EVENTPASS",
+      "description": "Application de billetterie événementielle conçue avec Flutter et Express.js.",
+      "language": "FLUTTER"
+    },
+    "kaaydeuk": {
+      "name": "KAAYDEUK",
+      "description": "Plateforme de covoiturage interurbain propulsée par Flutter et Django.",
+      "language": "FLUTTER"
+    },
+    "sett_wecc": {
+      "name": "SETT WECC",
+      "description": "Service mobile de blanchisserie et pressing bâti avec Flutter et Flask.",
+      "language": "FLUTTER"
+    }
+  },
   "palette": {
     "bg": "#111111",
     "surface": "#161616",

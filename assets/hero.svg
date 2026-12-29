@@ -9,11 +9,11 @@
   <rect x="0.5" y="0.5" width="1199" height="279" fill="none" stroke="#2a2a2a"/>
 
   <!-- Left Editorial Typography -->
-  <text x="48" y="68" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.4">STUDIO / OPEN SOURCE</text>
+  <text x="48" y="68" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.4">DAKAR, SENEGAL  •  JUST CODE IT.</text>
 
   <text x="46" y="156" fill="#f5f0e8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2">BAAY-FAAL</text>
 
-  <text x="48" y="196" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.4">CREATIVE DEVELOPER &amp; BUILDER  •  CRAFTING MINIMAL OPEN-SOURCE TOOLS</text>
+  <text x="48" y="196" fill="#8e8980" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.4">FULLSTACK &amp; MOBILE DEVELOPER  •  &lt;/BAAY_HACKER&gt;</text>
 
   <rect x="48" y="218" width="180" height="30" rx="2" fill="#161616" stroke="#2a2a2a"/>
   <text x="138" y="237" text-anchor="middle" fill="#f5f0e8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">GITHUB / @BAAY-FAAL</text>
